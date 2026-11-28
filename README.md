@@ -82,4 +82,4 @@
 
 ## 🧰 My homelab
 
-<a href="https://github.com/Gapoly/"><img src="logos/homelab.png" alt="My Homelab" height="50" /></a>
+<a href="https://github.com/Gapoly/"><img src="ressources/homelab2.png" alt="My Homelab"/></a>
