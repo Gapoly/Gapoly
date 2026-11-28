@@ -80,6 +80,4 @@
 </tr>
 </table>
 
-## 🧰 My homelab
-
 <a href="https://github.com/Gapoly/"><img src="ressources/homelab2.png" alt="My Homelab"/></a>
