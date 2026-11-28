@@ -82,25 +82,4 @@
 
 ## 🧰 My homelab
 
-<div align="center">
-<a href="https://www.proxmox.com/en/"><img src="logos/proxmox.png" alt="Proxmox VE" height="50" /></a>
-<a href="https://www.truenas.com/"><img src="logos/truenas%20scale.png" alt="TrueNAS" height="50" /></a>
-<a href="https://opnsense.org/"><img src="logos/opnsense.png" alt="OPNsense" height="50" /></a>
-<a href="https://about.gitea.com/"><img src="logos/gitea.png" alt="Gitea" height="40" /></a>
-<a href="https://www.linux.org/"><img src="https://static.vecteezy.com/system/resources/previews/016/460/767/original/linux-os-logo-top-operating-system-signs-free-png.png" alt="Linux" height="50" /></a>
-<a href="https://www.docker.com/"><img src="logos/docker%20square.png" alt="Docker" height="50" /></a>
-<a href="https://developer.hashicorp.com/terraform"><img src="logos/terraform.png" alt="Terraform" height="50" /></a>
-<a href="https://www.ansible.com/"><img src="https://elpuig.xeill.net/Members/vcarceler/articulos/ansible/Ansible_logo.svg.png/@@images/91bf27d2-4ecb-46fa-ab91-ff62696b9109.png" alt="Ansible" height="50" /></a>
-<a href="https://cloud-init.io/"><img src="logos/cloud-init.svg" alt="Cloud-Init" height="50" /></a>
-</div>
-
-<br>
-
-<img src="https://user-images.githubusercontent.com/74038190/225813708-98b745f2-7d22-48cf-9150-083f1b00d6c9.gif" alt="Divider" width="100%" />
-
-## ⚡ Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=gapoly&show_icons=true&theme=radical" alt="GitHub stats" width="49%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=gapoly&hide=javascript,html&theme=radical" alt="Top languages" width="49%" />
-</p>
+<a href="https://github.com/Gapoly/"><img src="logos/homelab.png" alt="My Homelab" height="50" /></a>
